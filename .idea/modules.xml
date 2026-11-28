@@ -3,6 +3,10 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/InterfaceGraphiqueBiblio.iml" filepath="$PROJECT_DIR$/.idea/InterfaceGraphiqueBiblio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projet-depart_TP2/Projet-depart_TP2/client/client.iml" filepath="$PROJECT_DIR$/Projet-depart_TP2/Projet-depart_TP2/client/client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projet-depart_TP2/client/client1.iml" filepath="$PROJECT_DIR$/Projet-depart_TP2/client/client1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/serveur_Bibliotheque.iml" filepath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/serveur_Bibliotheque.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projet-depart_TP2/Projet-depart_TP2/serveur_Bibliotheque/serveur_Bibliotheque1.iml" filepath="$PROJECT_DIR$/Projet-depart_TP2/Projet-depart_TP2/serveur_Bibliotheque/serveur_Bibliotheque1.iml" />
     </modules>
   </component>
 </project>

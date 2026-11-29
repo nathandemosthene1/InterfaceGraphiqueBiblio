@@ -14,6 +14,7 @@ public class ComposantTable extends JPanel {
     public ComposantTable(String titre, int largeur, int hauteur, String[] nomsColonnes) {
         this.nomsColonnes = nomsColonnes;
         this.defaultTableModel = new DefaultTableModel(0, nomsColonnes.length);
+        this.defaultTableModel.setColumnIdentifiers(nomsColonnes); //Donne les colonnes la valeur de nomColonnes
         this.table = new JTable(this.defaultTableModel);
         this.table.setFont(Config.fonte);
         JLabel label = new JLabel();

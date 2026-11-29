@@ -12,21 +12,18 @@ public class TestVue {
             frame.setSize(600, 400);
             frame.setLayout(new java.awt.BorderLayout());
 
-            // 1. Créer le composant table
             String[] colonnes = {"Id", "Titre", "Auteur"};
             ComposantTable maTable = new ComposantTable("Liste des livres", 500, 300, colonnes);
 
-            // 2. Générer 50 fausses données avec une boucle
             Vector<Vector<String>> donneesTest = new Vector<>();
 
             for (int i = 1; i <= 50; i++) {
                 Vector<String> ligne = new Vector<>();
                 ligne.add(String.valueOf(i)); // L'ID (converti en String)
 
-                // On alterne un peu les titres pour faire plus réaliste
                 if (i % 2 == 0) {
                     ligne.add("Livre de Java - Tome " + i);
-                    ligne.add("Auteur " + (char)('A' + (i % 26))); // Génère A, B, C...
+                    ligne.add("Auteur " + (char)('A' + (i % 26)));
                 } else {
                     ligne.add("Clean Code");
                     ligne.add("Robert Martin");
@@ -35,10 +32,8 @@ public class TestVue {
                 donneesTest.add(ligne);
             }
 
-            // 3. Mettre à jour la table
             maTable.mettreAJour(donneesTest);
-
-            // 4. Afficher
+            
             frame.add(maTable, java.awt.BorderLayout.CENTER);
             frame.setVisible(true);
         });

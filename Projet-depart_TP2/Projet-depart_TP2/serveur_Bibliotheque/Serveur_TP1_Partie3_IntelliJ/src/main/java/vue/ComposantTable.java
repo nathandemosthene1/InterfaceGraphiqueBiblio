@@ -8,31 +8,37 @@ import java.util.Vector;
 public class ComposantTable extends JPanel {
     private JTable table;
     private String[] nomsColonnes;
+    private DefaultTableModel defaultTableModel;
+    private JScrollPane scrollPane;
 
     public ComposantTable(String titre, int largeur, int hauteur, String[] nomsColonnes) {
         this.nomsColonnes = nomsColonnes;
-        this.table = new JTable();
+        this.defaultTableModel = new DefaultTableModel(0, nomsColonnes.length);
+        this.table = new JTable(this.defaultTableModel);
         this.table.setFont(Config.fonte);
+        JLabel label = new JLabel();
+        label.setText(titre);
+        scrollPane = new JScrollPane(this.table);
+        scrollPane.setVerticalScrollBarPolicy(JScrollPane.VERTICAL_SCROLLBAR_ALWAYS);
+        this.add(label);
+        this.add(scrollPane);
         table.setDefaultEditor(Object.class, null); // Non editable Source - https://stackoverflow.com/a/36356371
-
+        table.setSelectionMode(ListSelectionModel.SINGLE_SELECTION); //Permet seulement selectionnement d'une ligne
         // À compléter
     }
-    //DefaultTableModel defaultTableModel = new DefaultTableModel();
 
-    private void configurationTable(){
-        JFrame frame = new JFrame("");
-        //frame.setTitle(ComposantTable.title);
-    }
 
     // Compléter l’implémentation de la classe
     public void enregistrerEcouteur(MouseListener ml){
-
+        ComposantTable.this.table.addMouseListener(ml);
     }
     public int ligneSelectionnee(){
-
-        return 0;
+        return table.getSelectedRow();
     }
     public void mettreAJour(Vector<Vector<String>> donnees){
-
+        defaultTableModel.setRowCount(0);
+        for (Vector<String> ligneData : donnees) { //(First google search) https://docs.oracle.com/javase/tutorial/uiswing/components/table.html
+            defaultTableModel.addRow(ligneData);
+        }
     }
 }

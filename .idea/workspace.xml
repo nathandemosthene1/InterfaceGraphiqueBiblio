@@ -5,54 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45b2cfb8-7022-4772-851a-360ee9a3919e" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/client/Client.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/client/Client.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/client/Config.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/client/Config.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/client/GestionnaireEvenementClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/client/GestionnaireEvenementClient.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/evenement/Evenement.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/evenement/Evenement.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/evenement/EvenementUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/evenement/EvenementUtil.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/evenement/GestionnaireEvenement.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/evenement/GestionnaireEvenement.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/net/Connexion.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/net/Connexion.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/thread/Lecteur.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/thread/Lecteur.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/thread/ThreadEcouteurDeTexte.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/atoudeft/commun/thread/ThreadEcouteurDeTexte.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/demo/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/MiniClient/src/main/java/com/demo/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/client/README_CLIENT_SEUL.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/client/README_CLIENT_SEUL.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/README_PARTIE3.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/README_PARTIE3.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/evenement/Evenement.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/evenement/Evenement.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/evenement/EvenementUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/evenement/EvenementUtil.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/evenement/GestionnaireEvenement.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/evenement/GestionnaireEvenement.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/net/Connexion.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/net/Connexion.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/thread/Lecteur.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/thread/Lecteur.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/thread/ThreadEcouteurDeTexte.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/commun/thread/ThreadEcouteurDeTexte.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/serveur/Config.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/serveur/Config.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/serveur/GestionnaireEvenementServeur.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/serveur/GestionnaireEvenementServeur.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/serveur/Serveur.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/serveur/Serveur.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/serveur/ThreadEcouteurDeConnexions.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/atoudeft/serveur/ThreadEcouteurDeConnexions.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/demo/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/com/demo/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Demo.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Demo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Emprunt.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Emprunt.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Etudiant.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Etudiant.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/FilePrioriteReservations.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/FilePrioriteReservations.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/GestionnaireBibliotheque.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/GestionnaireBibliotheque.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/IListeEmprunts.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/IListeEmprunts.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/IListeLivres.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/IListeLivres.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/ListeEmprunts.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/ListeEmprunts.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/ListeLivres.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/ListeLivres.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Livre.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Livre.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Personnel.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Personnel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Professeur.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Professeur.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Reservation.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Reservation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/StatutEmprunt.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/StatutEmprunt.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/StatutLivre.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/StatutLivre.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/StatutReservation.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/StatutReservation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/TypeUtilisateur.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/TypeUtilisateur.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Utilisateur.java" beforeDir="false" afterPath="$PROJECT_DIR$/Projet-depart_TP2/serveur_Bibliotheque/Serveur_TP1_Partie3_IntelliJ/src/main/java/gestionnaireBibliotheque/Utilisateur.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -71,12 +24,41 @@
   "keyToString": {
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "C:/Users/natha/OneDrive/Documents/GitHub/InterfaceGraphiqueBiblio/Projet-depart_TP2/Projet-depart_TP2",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.0",
     "settings.editor.selected.configurable": "preferences.keymap"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="Demo" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="gestionnaireBibliotheque.Demo" />
+      <module name="serveur_Bibliotheque" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="gestionnaireBibliotheque.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.demo.Main" />
+      <module name="serveur_Bibliotheque1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.demo.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">

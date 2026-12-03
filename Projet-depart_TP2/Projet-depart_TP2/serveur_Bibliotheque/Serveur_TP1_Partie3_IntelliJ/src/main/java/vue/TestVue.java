@@ -1,40 +1,26 @@
 package vue;
 
+import gestionnaireBibliotheque.GestionnaireBibliotheque;
 import javax.swing.*;
-import java.util.Vector;
+import java.awt.*;
 
 public class TestVue {
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> {
-
-            JFrame frame = new JFrame("Test Isolé de ComposantTable");
+            // 1. Créer la fenêtre
+            JFrame frame = new JFrame("Test - Panneau Utilisateurs");
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-            frame.setSize(600, 400);
-            frame.setLayout(new java.awt.BorderLayout());
+            frame.setSize(800, 600);
+            frame.setLayout(new BorderLayout());
 
-            String[] colonnes = {"Id", "Titre", "Auteur"};
-            ComposantTable maTable = new ComposantTable("Liste des livres", 500, 300, colonnes);
+            // 2. Créer le modèle
+            GestionnaireBibliotheque gestionnaire = new GestionnaireBibliotheque();
 
-            Vector<Vector<String>> donneesTest = new Vector<>();
+            // 3. Instancier ton panneau
+            PanneauUtilisateurs panneau = new PanneauUtilisateurs(gestionnaire);
 
-            for (int i = 1; i <= 50; i++) {
-                Vector<String> ligne = new Vector<>();
-                ligne.add(String.valueOf(i)); // L'ID (converti en String)
-
-                if (i % 2 == 0) {
-                    ligne.add("Livre de Java - Tome " + i);
-                    ligne.add("Auteur " + (char)('A' + (i % 26)));
-                } else {
-                    ligne.add("Clean Code");
-                    ligne.add("Robert Martin");
-                }
-
-                donneesTest.add(ligne);
-            }
-
-            maTable.mettreAJour(donneesTest);
-            
-            frame.add(maTable, java.awt.BorderLayout.CENTER);
+            // 4. Ajouter le panneau à la fenêtre
+            frame.add(panneau, BorderLayout.CENTER);
             frame.setVisible(true);
         });
     }

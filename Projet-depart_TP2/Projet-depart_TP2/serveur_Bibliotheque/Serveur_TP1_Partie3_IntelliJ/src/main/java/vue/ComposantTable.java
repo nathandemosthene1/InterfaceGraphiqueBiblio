@@ -25,7 +25,7 @@ public class ComposantTable extends JPanel {
         this.add(scrollPane);
         table.setDefaultEditor(Object.class, null); // Non editable Source - https://stackoverflow.com/a/36356371
         table.setSelectionMode(ListSelectionModel.SINGLE_SELECTION); //Permet seulement selectionnement d'une ligne
-        // À compléter
+
     }
 
 

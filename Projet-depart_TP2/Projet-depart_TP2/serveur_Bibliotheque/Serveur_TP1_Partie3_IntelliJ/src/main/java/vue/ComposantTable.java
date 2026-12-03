@@ -25,11 +25,13 @@ public class ComposantTable extends JPanel {
         this.add(scrollPane);
         table.setDefaultEditor(Object.class, null); // Non editable Source - https://stackoverflow.com/a/36356371
         table.setSelectionMode(ListSelectionModel.SINGLE_SELECTION); //Permet seulement selectionnement d'une ligne
-        // À compléter
+        table.getTableHeader().setReorderingAllowed(false);
+        this.setLayout(new java.awt.BorderLayout());
+        this.add(label, java.awt.BorderLayout.NORTH);
+        this.add(scrollPane, java.awt.BorderLayout.CENTER);
+        this.setPreferredSize(new java.awt.Dimension(largeur, hauteur));
     }
 
-
-    // Compléter l’implémentation de la classe
     public void enregistrerEcouteur(MouseListener ml){
         ComposantTable.this.table.addMouseListener(ml);
     }

@@ -15,7 +15,10 @@ package com.demo;
 
 import com.atoudeft.serveur.Config;
 import com.atoudeft.serveur.Serveur;
+import gestionnaireBibliotheque.GestionnaireBibliotheque;
+import vue.MiniServeurBibliothequeUI;
 
+import javax.swing.*;
 import java.util.Scanner;
 
 /**
@@ -37,7 +40,18 @@ public class Main {
         Scanner clavier = new Scanner(System.in);
         String saisie;
 
-        Serveur serveur = new Serveur(Config.PORT_SERVEUR);
+        // TP2 : un seul gestionnaire, partage par la fenetre et le serveur
+        final GestionnaireBibliotheque gestionnaireBibliotheque = new GestionnaireBibliotheque();
+
+        // TP2 : la fenetre principale est affichee dans le thread EDT
+        SwingUtilities.invokeLater(new Runnable() {
+            @Override
+            public void run() {
+                new MiniServeurBibliothequeUI(gestionnaireBibliotheque).setVisible(true);
+            }
+        });
+
+        Serveur serveur = new Serveur(Config.PORT_SERVEUR, gestionnaireBibliotheque);
         if (serveur.demarrer()) {
             System.out.println("Serveur demarre et a l'ecoute.");
             System.out.println("Saisissez EXIT pour arreter le serveur.");

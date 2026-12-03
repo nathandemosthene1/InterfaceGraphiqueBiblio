@@ -1,14 +1,17 @@
 package gestionnaireBibliotheque;
 
+import observer.Observable;
+
 import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
 
-public class GestionnaireBibliotheque {
+public class GestionnaireBibliotheque extends Observable {
     private Map<Integer, Utilisateur> utilisateurs;
     private Map<Integer, Utilisateur> utilisateursAuthentifies;
     private ListeLivres livres;
     private FilePrioriteReservations reservationsEnAttente;
+    private String dernierMessageActivite;
 
     public GestionnaireBibliotheque() {
         utilisateurs = new HashMap<>();
@@ -44,19 +47,92 @@ public class GestionnaireBibliotheque {
         utilisateurs.put(202, new Personnel(202, "Mathieu"));
         utilisateurs.put(301, new Professeur(301, "Isabelle"));
         utilisateurs.put(302, new Professeur(302, "Jean"));
+
+        dernierMessageActivite = "Chargement initial des " + livres.taille() + " livres et des "
+                + utilisateurs.size() + " utilisateurs.";
     }
 
     public void ajouterLivre(Livre livre) {
-        livres.ajouter(livre);
+        if (livres.ajouter(livre)) {
+            dernierMessageActivite = "Ajout du livre " + livre.getTitre() + " (id " + livre.getId()
+                    + ") a partir de l'interface graphique.";
+            notifierObservateurs();
+        }
     }
 
     public void ajouterUtilisateur(Utilisateur utilisateur) {
         utilisateurs.put(utilisateur.getId(), utilisateur);
+        dernierMessageActivite = "Ajout de l'utilisateur " + utilisateur.getNom()
+                + " (id " + utilisateur.getId() + ").";
+        notifierObservateurs();
+    }
+    public ListeLivres getLivres() {
+        return livres;
+    }
+
+    public Map<Integer, Utilisateur> getUtilisateurs() {
+        return utilisateurs;
+    }
+
+    public Map<Integer, Utilisateur> getUtilisateursAuthentifies() {
+        return utilisateursAuthentifies;
+    }
+
+    public String getDernierMessageActivite() {
+        return dernierMessageActivite;
+    }
+
+    public boolean estAuthentifie(Utilisateur utilisateur) {
+        return utilisateursAuthentifies.containsValue(utilisateur);
+    }
+
+    public int compterLivresDisponibles() {
+        return compterLivresParStatut(StatutLivre.DISPONIBLE);
+    }
+
+    public int compterLivresEmpruntes() {
+        return compterLivresParStatut(StatutLivre.EMPRUNTE);
+    }
+
+    public int compterLivresReserves() {
+        return compterLivresParStatut(StatutLivre.RESERVE);
+    }
+
+    public int compterEmpruntsEnCours() {
+        int total = 0;
+        for (Utilisateur utilisateur : utilisateurs.values()) {
+            total += utilisateur.getEmpruntsEnCours().taille();
+        }
+        return total;
+    }
+
+    public int compterEmpruntsTermines() {
+        int total = 0;
+        for (Utilisateur utilisateur : utilisateurs.values()) {
+            total += utilisateur.getEmpruntsTermines().taille();
+        }
+        return total;
+    }
+
+    public int compterReservationsEnAttente() {
+        return reservationsEnAttente.nombreReservationsEnAttente();
+    }
+
+    private int compterLivresParStatut(StatutLivre statut) {
+        int compteur = 0;
+        for (Livre livre : livres) {
+            if (livre.getStatut() == statut) {
+                compteur++;
+            }
+        }
+        return compteur;
     }
 
     public String traiterCommande(int idConnexion, String typeCommande, String argument) {
+        String reponse;
+
         if (typeCommande == null) {
-            return "COMMAND_ERROR";
+            typeCommande = "";
         }
 
         typeCommande = typeCommande.trim().toUpperCase();
@@ -67,26 +143,43 @@ public class GestionnaireBibliotheque {
 
         switch (typeCommande) {
             case "REGISTER":
-                return traiterREGISTER(argument);
+                reponse = traiterREGISTER(argument);
+                break;
             case "ID":
-                return traiterID(idConnexion, argument);
+                reponse = traiterID(idConnexion, argument);
+                break;
             case "BOOKS":
-                return traiterBOOKS();
+                reponse = traiterBOOKS();
+                break;
             case "BORROW":
-                return traiterBORROW(idConnexion, argument);
+                reponse = traiterBORROW(idConnexion, argument);
+                break;
             case "RETURN":
-                return traiterRETURN(idConnexion, argument);
+                reponse = traiterRETURN(idConnexion, argument);
+                break;
             case "RESERVE":
-                return traiterRESERVE(idConnexion, argument);
+                reponse = traiterRESERVE(idConnexion, argument);
+                break;
             case "INFO":
-                return traiterINFO(idConnexion, argument);
+                reponse = traiterINFO(idConnexion, argument);
+                break;
             case "PENALTY":
-                return traiterPENALTY(idConnexion, argument);
+                reponse = traiterPENALTY(idConnexion, argument);
+                break;
             case "EXIT":
-                return traiterEXIT(idConnexion);
+                reponse = traiterEXIT(idConnexion);
+                break;
             default:
-                return "COMMAND_ERROR";
+                reponse = "COMMAND_ERROR";
         }
+        if ("COMMAND_ERROR".equals(reponse)) {
+            dernierMessageActivite = "Commande non reconnue : " + typeCommande + ".";
+        } else if (reponse.endsWith("_ERROR")) {
+            dernierMessageActivite = "Commande " + typeCommande + " refusee : " + reponse + ".";
+        }
+
+        notifierObservateurs();
+        return reponse;
     }
 
     public String traiterID(int idConnexion, String argument) {
@@ -117,6 +210,8 @@ public class GestionnaireBibliotheque {
         }
 
         utilisateursAuthentifies.put(idConnexion, utilisateur);
+        dernierMessageActivite = "Authentification de " + utilisateur.getNom()
+                + " (id " + utilisateur.getId() + ").";
         return "AUTHORIZED " + utilisateur.getId() + " " + utilisateur.getNom();
     }
 
@@ -131,6 +226,7 @@ public class GestionnaireBibliotheque {
                     + livre.getStatut() + "}";
         }
 
+        dernierMessageActivite = "Envoi de la liste des livres au client.";
         return reponse;
     }
 
@@ -174,6 +270,9 @@ public class GestionnaireBibliotheque {
         utilisateur.ajouterEmpruntEnCours(emprunt);
         livre.setStatut(StatutLivre.EMPRUNTE);
 
+        dernierMessageActivite = utilisateur.getNom() + " a emprunte le livre " + livre.getTitre()
+                + " (emprunt " + emprunt.getId() + ", retour prevu au jour "
+                + emprunt.getJourRetourPrevu() + ").";
         return "BORROW_OK " + emprunt.getId() + " "
                 + livre.getId() + " "
                 + emprunt.getJourRetourPrevu();
@@ -215,6 +314,7 @@ public class GestionnaireBibliotheque {
 
         if (reservation == null) {
             livre.setStatut(StatutLivre.DISPONIBLE);
+            dernierMessageActivite = utilisateur.getNom() + " a retourne le livre " + livre.getTitre() + ".";
             return "RETURN_OK " + emprunt.getId() + " " + livre.getId();
         }
 
@@ -230,6 +330,9 @@ public class GestionnaireBibliotheque {
             livre.setStatut(StatutLivre.EMPRUNTE);
         }
 
+        dernierMessageActivite = utilisateur.getNom() + " a retourne le livre " + livre.getTitre()
+                + " ; il est attribue a " + utilisateurPrioritaire.getNom()
+                + " (reservation " + reservation.getId() + ").";
         return "RESERVATION_ASSIGNED " + nouvelEmprunt.getId() + " " + livre.getId();
     }
 
@@ -276,6 +379,8 @@ public class GestionnaireBibliotheque {
         utilisateur.ajouterReservation(reservation);
         livre.setStatut(StatutLivre.RESERVE);
 
+        dernierMessageActivite = utilisateur.getNom() + " a reserve le livre " + livre.getTitre()
+                + " (reservation " + reservation.getId() + ").";
         return "RESERVATION_OK " + reservation.getId() + " " + livre.getId();
     }
 
@@ -299,6 +404,7 @@ public class GestionnaireBibliotheque {
                         + emprunt.getStatut() + "}";
             }
 
+            dernierMessageActivite = "Envoi des emprunts en cours de " + utilisateur.getNom() + ".";
             return reponse;
         }
 
@@ -321,6 +427,8 @@ public class GestionnaireBibliotheque {
             return "BAD_BORROW_ERROR";
         }
 
+        dernierMessageActivite = "Envoi des informations de l'emprunt " + emprunt.getId()
+                + " a " + utilisateur.getNom() + ".";
         return "INFO 1 {" + emprunt.getId() + " "
                 + emprunt.getLivre().getId() + " "
                 + emprunt.getJourEmprunt() + " "
@@ -363,6 +471,9 @@ public class GestionnaireBibliotheque {
         int joursRetard = emprunt.calculerJoursRetard(jourActuel);
         double montant = utilisateur.calculerPenalite(joursRetard);
 
+        dernierMessageActivite = String.format(Locale.US,
+                "Penalite de %s pour l'emprunt %d : %.2f $ (%d jour(s) de retard).",
+                utilisateur.getNom(), emprunt.getId(), montant, joursRetard);
         return String.format(Locale.US, "PENALTY %.2f %d", montant, joursRetard);
     }
 
@@ -410,6 +521,8 @@ public class GestionnaireBibliotheque {
         }
 
         utilisateurs.put(idUtilisateur, utilisateur);
+        dernierMessageActivite = "Enregistrement de l'utilisateur " + nom + " (id " + idUtilisateur
+                + ", " + typeUtilisateur + ").";
         return "REGISTERED " + idUtilisateur + " " + nom;
     }
 
@@ -418,7 +531,9 @@ public class GestionnaireBibliotheque {
             return "AUTHENTICATION_ERROR";
         }
 
-        utilisateursAuthentifies.remove(idConnexion);
+        Utilisateur utilisateur = utilisateursAuthentifies.remove(idConnexion);
+        dernierMessageActivite = "Deconnexion de " + utilisateur.getNom()
+                + " (id " + utilisateur.getId() + ").";
         return "END";
     }
 }
